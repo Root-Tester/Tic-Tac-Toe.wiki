@@ -1,2 +1,0 @@
-Welcome to the Tic-Tac-Toe wiki!
-
