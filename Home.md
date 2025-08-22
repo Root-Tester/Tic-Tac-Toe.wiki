@@ -97,9 +97,6 @@ Feel free to contribute! To contribute:
 
 4. Open a pull request.
 
-We appreciate your contributions!
+I appreciate your contributions!
 
-## Demo
-
-You can check out a live demo of this Tic-Tac-Toe game [here](https://root-tester.github.io/Tic-Tac-Toe/).
 
